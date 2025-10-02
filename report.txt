@@ -1,0 +1,28 @@
+# Task 7 – Browser Extension Audit Report
+
+## Extension Review
+
+- Extensions installed:
+  - AdGuard AdBlocker
+  - Browsec VPN
+  - Cookie-Editor
+  - FoxyProxy
+  - Hack-Tools
+  - Wappalyzer – Technology Profiler
+
+## Findings
+
+- All extensions were reviewed for permissions, popularity, and trusted developers.
+- No suspicious, risky, or unnecessary extensions were found; all are useful tools for privacy, security, web analysis, or testing.
+- No extensions needed to be removed.
+
+## Best Practices
+
+- Regularly review extension permissions and sources before installing.
+- Remove extensions that are unused, untrusted, or request unnecessary permissions.
+- Only install extensions from official repositories with good user reviews.
+
+## Screenshot Evidence
+
+- Included: Extension manager listing all installed/active extensions.
+
